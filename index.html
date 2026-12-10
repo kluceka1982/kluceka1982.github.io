@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GlowishCoding: Spiele im 16-Bit-Stil</title>
+<meta name="description" content="Spiele von GlowishCoding: Biostorm, Baalbarian, Eboria und mehr. A bready game experiment.">
+<meta name="theme-color" content="#070917">
+<meta property="og:type" content="website">
+<meta property="og:title" content="GlowishCoding">
+<meta property="og:description" content="a bready game experiment">
+<meta property="og:url" content="https://kluceka1982.github.io/">
+<meta property="og:image" content="https://kluceka1982.github.io/assets/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip" href="#choose" data-t="skip">Zur Spielauswahl</a>
+
+<header class="banner">
+  <div class="langs" role="group" aria-label="Sprache" data-t-label="language">
+    <button type="button" data-lang="de" aria-pressed="true" aria-label="Deutsch">DE</button>
+    <button type="button" data-lang="en" aria-pressed="false" aria-label="English">EN</button>
+  </div>
+  <h1 class="vh">GlowishCoding</h1>
+  <div class="stage"><canvas id="banner" aria-hidden="true"></canvas></div>
+  <div class="ground">
+    <p class="tagline" lang="en">a bready game experiment</p>
+    <a class="start" id="start" href="#choose" lang="en">Press Start</a>
+  </div>
+</header>
+
+<main>
+  <div class="head" id="choose">
+    <h2 data-t="choose">Wähle dein Spiel</h2>
+    <p class="keys" data-t="keys">Pfeiltasten wählen, Enter startet</p>
+  </div>
+  <div class="grid" id="games"></div>
+  <noscript>
+    <p class="text">Die Übersicht braucht JavaScript. Direkt zu den Spielen:
+      <a href="https://kluceka1982.github.io/biostorm/">Biostorm</a>,
+      <a href="https://baalbarian.netlify.app/">Baalbarian</a></p>
+  </noscript>
+</main>
+
+<footer>
+  <p>© 2026 GlowishCoding</p>
+  <p><a href="https://github.com/kluceka1982">GitHub</a></p>
+</footer>
+
+<!-- Klassische Skripte in fester Reihenfolge: So läuft die Seite auch per Doppelklick (file://) -->
+<script src="js/versions.js"></script>
+<script src="js/projects.js"></script>
+<script src="js/i18n.js"></script>
+<script src="js/banner.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
