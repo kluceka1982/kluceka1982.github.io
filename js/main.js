@@ -94,7 +94,8 @@
   function fitShot(canvas) {
     const { image, focus } = images[canvas.dataset.id],
       box = canvas.parentElement;
-    if (!image.naturalWidth || !box.clientWidth) return;
+    // "complete" abwarten: Die Maße sind schon bekannt, während das Bild noch lädt, gezeichnet würde dann nichts
+    if (!image.complete || !image.naturalWidth || !box.clientWidth) return;
     const dpr = window.devicePixelRatio || 1,
       cover = Math.max(box.clientWidth / image.naturalWidth, box.clientHeight / image.naturalHeight) * dpr,
       factor = Math.max(1, Math.ceil(cover - 0.01)),
