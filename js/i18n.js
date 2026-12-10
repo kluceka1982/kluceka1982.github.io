@@ -12,6 +12,7 @@ const TEXTS = {
     wip: 'In Arbeit',
     version: 'Version',
     updated: 'Stand',
+    tech: 'Technik',
     keys: 'Pfeiltasten wählen, Enter startet'
   },
   en: {
@@ -26,6 +27,7 @@ const TEXTS = {
     wip: 'In progress',
     version: 'Version',
     updated: 'Updated',
+    tech: 'Built with',
     keys: 'Arrow keys to choose, Enter to start'
   }
 };

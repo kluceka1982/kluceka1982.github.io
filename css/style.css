@@ -288,6 +288,15 @@ h3::before {
   margin-top: 12px;
   text-wrap: pretty;
 }
+.tech {
+  grid-column: 1 / -1;
+  margin-top: 12px;
+  color: var(--soft);
+}
+.tech b {
+  color: var(--accent);
+  font-weight: 400;
+}
 .actions {
   grid-column: 1 / -1;
   display: flex;

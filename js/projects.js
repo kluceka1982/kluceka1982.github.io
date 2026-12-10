@@ -4,6 +4,7 @@
    color   Leitfarbe der Kachel
    image   Szene aus assets/tiles (320×180 für große, 240×135 für kleine Kacheln)
    focus   welcher Bildteil sichtbar bleibt, wenn die Kachel das Bild beschneidet: [waagrecht, senkrecht], 0 bis 1
+   tech    verwendete Technologien, in beiden Sprachen gleich
    big     true = große Kachel oben
    play    Adresse zum Spielen; ohne sie erscheint "In Arbeit"
    source  Adresse des öffentlichen Quellcodes (optional)
@@ -15,6 +16,7 @@ const PROJECTS = [
     color: '#ff6f9c',
     image: 'assets/tiles/biostorm.png',
     focus: [0.5, 0.7],
+    tech: ['JavaScript', 'PixiJS 8 (WebGL)', 'PeerJS (WebRTC)', 'Web Audio'],
     big: true,
     play: 'https://kluceka1982.github.io/biostorm/',
     source: 'https://github.com/kluceka1982/biostorm',
@@ -35,6 +37,7 @@ const PROJECTS = [
     color: '#ff9340',
     image: 'assets/tiles/baalbarian.png',
     focus: [0.75, 0.9],
+    tech: ['JavaScript', 'HTML5 Canvas', 'Web Audio'],
     big: true,
     play: 'https://baalbarian.netlify.app/',
     de: {
@@ -54,6 +57,7 @@ const PROJECTS = [
     color: '#8fd06a',
     image: 'assets/tiles/eboria.png',
     focus: [0.3, 0.5],
+    tech: ['JavaScript', 'HTML5 Canvas'],
     de: {
       genre: 'Dark-Fantasy-Action-RPG',
       stage: 'Prototyp',
@@ -73,14 +77,15 @@ const PROJECTS = [
     color: '#b98cff',
     image: 'assets/tiles/crpg.png',
     focus: [0.4, 0.5],
+    tech: ['C++20', 'SFML 3', 'CMake'],
     de: {
       genre: 'Sci-Fi-Action-RPG',
-      text: 'Arbeitstitel für ein Action-RPG von oben in C++. Bisher erkundest du die verbundenen Räume einer Raumstation, Kampf und Charakterwerte kommen als Nächstes.',
+      text: 'Arbeitstitel für ein Action-RPG mit Blick von oben. Bisher erkundest du die verbundenen Räume einer Raumstation, Kampf und Charakterwerte kommen als Nächstes.',
       alt: 'Blick von oben in einen Reaktorraum mit violett leuchtenden Maschinen und der Spielfigur.'
     },
     en: {
       genre: 'Sci-fi action RPG',
-      text: 'Working title of a top-down action RPG in C++. So far you explore the connected rooms of a space station, with combat and character stats coming next.',
+      text: 'Working title of a top-down action RPG. So far you explore the connected rooms of a space station, with combat and character stats coming next.',
       alt: 'Top-down view of a reactor room with glowing violet machines and the player character.'
     }
   },
@@ -90,6 +95,7 @@ const PROJECTS = [
     color: '#f0c25a',
     image: 'assets/tiles/nebelkarte.png',
     focus: [0.5, 0.6],
+    tech: ['JavaScript', 'HTML5 Canvas', 'Web Audio', 'IndexedDB'],
     de: {
       genre: 'Werkzeug für Pen & Paper',
       text: 'Digitale Spielkarte für den Rollenspielabend: Figuren, Nebel des Krieges, Licht, Wetter und Musik. Die Spieler sehen auf dem zweiten Bildschirm nur, was sie sehen dürfen.',

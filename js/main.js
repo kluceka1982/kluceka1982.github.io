@@ -37,6 +37,12 @@
     return plate;
   }
 
+  /** Zeile mit den Technologien; geschützte Leerzeichen halten Namen wie "Web Audio" beim Umbruch zusammen. */
+  function techLine(tech) {
+    const names = tech.map(name => name.replaceAll(' ', '\u00a0')).join(', ');
+    return el('p', 'tech', {}, el('b', '', {}, TEXTS[lang].tech + ': '), names);
+  }
+
   function makeTile(project) {
     const t = TEXTS[lang],
       text = project[lang],
@@ -67,6 +73,7 @@
         el('p', 'genre', {}, text.genre),
         versionPlate(project),
         el('p', 'text', {}, text.text),
+        ...(project.tech ? [techLine(project.tech)] : []),
         actions
       )
     );
