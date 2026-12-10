@@ -99,7 +99,7 @@ a {
 }
 .tagline {
   color: #e3d2b4;
-  font: 400 clamp(0.625rem, 2.7vw, 0.875rem)/1.6 var(--head);
+  font: 400 clamp(0.5rem, 2.4vw, 0.875rem)/1.6 var(--head);
 }
 .start {
   padding: 10px 14px;
