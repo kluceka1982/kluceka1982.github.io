@@ -58,6 +58,7 @@ const PROJECTS = [
     image: 'assets/tiles/eboria.png',
     focus: [0.3, 0.5],
     tech: ['JavaScript', 'HTML5 Canvas'],
+    play: 'https://kluceka1982.github.io/Eboria-RPG/',
     de: {
       genre: 'Dark-Fantasy-Action-RPG',
       stage: 'Prototyp',
