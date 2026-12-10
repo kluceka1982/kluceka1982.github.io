@@ -39,7 +39,7 @@ const PROJECTS = [
     focus: [0.75, 0.9],
     tech: ['JavaScript', 'HTML5 Canvas', 'Web Audio'],
     big: true,
-    play: 'https://baalbarian.netlify.app/',
+    play: 'https://kluceka1982.github.io/Baalbarian/',
     de: {
       genre: 'Arena-Brawler',
       text: 'Der rote Mond weckt die Horden der Nacht. Vier Barbaren mit eigener Kampfweise schlagen, treten und blocken sich Welle für Welle bis zum Thron des Blutgotts. Mit Blutsegen, Händler und vielen Bossen.',

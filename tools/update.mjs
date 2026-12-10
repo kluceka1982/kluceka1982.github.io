@@ -63,7 +63,7 @@ export const SOURCES = {
   baalbarian: {
     online: true,
     async read(old, onlineOnly) {
-      const text = await web('https://baalbarian.netlify.app/js/config.js');
+      const text = await web(`https://${OWNER}.github.io/Baalbarian/js/config.js`);
       const version = pick(text, /const GAME_VERSION = '([\d.]+)'/, 'GAME_VERSION');
       if (old?.version === version && old.date) return old;
       if (onlineOnly) return { version, date: null };
