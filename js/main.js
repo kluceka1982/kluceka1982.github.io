@@ -136,6 +136,7 @@
     document.title = t.title;
     document.querySelectorAll('[data-t]').forEach(node => (node.textContent = t[node.dataset.t]));
     document.querySelectorAll('[data-t-label]').forEach(node => node.setAttribute('aria-label', t[node.dataset.tLabel]));
+    document.querySelectorAll('[data-t-alt]').forEach(node => (node.alt = t[node.dataset.tAlt]));
     document
       .querySelectorAll('[data-lang]')
       .forEach(node => node.setAttribute('aria-pressed', String(node.dataset.lang === lang)));

@@ -171,6 +171,16 @@ main {
   margin-bottom: 4px;
   color: var(--crust);
 }
+/* Pixelbild: dreifach vergrößert, so liegt jedes Bildpixel genau im Raster --px */
+.intro .art {
+  display: block;
+  width: calc(128 * var(--px));
+  max-width: 100%;
+  height: auto;
+  margin: 6px auto 10px;
+  image-rendering: pixelated;
+  box-shadow: 0 0 0 var(--px) var(--line);
+}
 .intro .sign {
   align-self: flex-end;
   margin-top: 10px;
