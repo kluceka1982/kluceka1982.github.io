@@ -193,7 +193,7 @@ main {
   .intro {
     display: grid;
     grid-template-columns: auto minmax(0, 1fr);
-    grid-template-rows: auto auto auto auto auto 1fr;
+    grid-template-rows: repeat(7, auto) 1fr; /* Überschrift, sechs Absätze, Unterschrift */
     gap: 14px 44px;
     max-width: none;
     padding: 34px 44px 34px;
@@ -205,7 +205,7 @@ main {
   .intro .art {
     grid-column: 1;
     grid-row: 2 / -1;
-    width: 512px; /* vierfach: bleibt ganzzahlig und damit scharf */
+    width: 640px; /* fünffach: bleibt ganzzahlig und damit scharf */
     margin: 0;
     align-self: center; /* bleibt mittig neben dem Text, egal wie lang er wird */
   }
@@ -218,7 +218,11 @@ main {
     justify-self: end;
   }
 }
+/* Mittlere Breiten: kleinere ganzzahlige Stufen, damit die Textspalte lesbar breit bleibt */
 @media (min-width: 1021px) and (max-width: 1320px) {
+  .intro .art { width: 512px; }
+}
+@media (min-width: 1021px) and (max-width: 1180px) {
   .intro .art { width: calc(128 * var(--px)); }
 }
 .head {
