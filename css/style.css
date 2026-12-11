@@ -149,6 +149,34 @@ main {
   margin: 0 auto;
   padding: 40px var(--side) 72px;
 }
+
+/* Einleitung: schmale Textspalte im gleichen Pixelrahmen wie die Kacheln */
+.intro {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  max-width: 74ch;
+  margin: var(--px) auto 56px;
+  padding: 28px clamp(18px, 4vw, 36px) 30px;
+  background: var(--panel);
+  box-shadow:
+    0 calc(var(--px) * -1) 0 var(--line),
+    calc(var(--px) * -1) 0 0 var(--line),
+    0 var(--px) 0 var(--line),
+    var(--px) 0 0 var(--line),
+    0 calc(var(--px) * 3) 0 #04050c;
+  text-wrap: pretty;
+}
+.intro h2 {
+  margin-bottom: 4px;
+  color: var(--crust);
+}
+.intro .sign {
+  align-self: flex-end;
+  margin-top: 10px;
+  color: #e3d2b4;
+  font: 400 clamp(0.625rem, 2.4vw, 0.8125rem)/1.6 var(--head);
+}
 .head {
   display: flex;
   flex-wrap: wrap;

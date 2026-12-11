@@ -13,7 +13,11 @@ const TEXTS = {
     version: 'Version',
     updated: 'Stand',
     tech: 'Technik',
-    keys: 'Pfeiltasten wählen, Enter startet'
+    keys: 'Pfeiltasten wählen, Enter startet',
+    introTitle: 'Ein Kindertraum aus Pixeln',
+    intro1: 'Als Kind in den 80ern saß ich vor flimmernden Bildschirmen, lauschte dem Piepsen der Soundchips und träumte davon, eines Tages eigene Spiele zu bauen: Welten aus Pixeln, voller Helden, Geheimnisse und Abenteuer.',
+    intro2: 'Heute werden diese Träume wahr. Den Code schreibe ich gemeinsam mit Claude, die Pixelgrafiken zeichne ich selbst, Pixel für Pixel. Erst Claude macht es überhaupt möglich, all das ganz allein zu verwirklichen.',
+    intro3: 'Doch auch mit Claude fällt kein Spiel vom Himmel: In jedem Projekt stecken viele, viele, viele Stunden Arbeit, unzählige Ideen und jede Menge Herzblut.'
   },
   en: {
     title: 'GlowishCoding: games in 16-bit style',
@@ -28,7 +32,11 @@ const TEXTS = {
     version: 'Version',
     updated: 'Updated',
     tech: 'Built with',
-    keys: 'Arrow keys to choose, Enter to start'
+    keys: 'Arrow keys to choose, Enter to start',
+    introTitle: 'A childhood dream made of pixels',
+    intro1: 'As a kid in the 80s I sat in front of flickering screens, listened to the beeps of sound chips and dreamed of one day building games of my own: worlds made of pixels, full of heroes, secrets and adventures.',
+    intro2: 'Today those dreams come true. I write the code together with Claude and draw the pixel art myself, pixel by pixel. Claude is what makes it possible at all to bring all of this to life on my own.',
+    intro3: 'Still, even with Claude no game falls from the sky: every project holds many, many, many hours of work, countless ideas and a whole lot of heart and soul.'
   }
 };
 
