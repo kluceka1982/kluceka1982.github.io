@@ -1,8 +1,8 @@
 /* Automatisch erzeugt von tools/update.mjs, nicht von Hand ändern. */
 const VERSIONS = {
   "biostorm": {
-    "version": "0.4.39",
-    "date": "2026-12-10"
+    "version": "0.4.41",
+    "date": "2026-12-11"
   },
   "baalbarian": {
     "version": "0.9.7",
@@ -10,7 +10,7 @@ const VERSIONS = {
   },
   "eboria": {
     "version": null,
-    "date": "2026-12-02"
+    "date": "2026-12-11"
   },
   "crpg": {
     "version": "0.1.0",
