@@ -38,7 +38,11 @@ Ist eine Quelle nicht erreichbar, bleibt der alte Wert stehen und das Skript mel
 | `js/main.js` | Kacheln und Bedienung |
 | `.github/workflows/pages.yml` | Veröffentlichung auf GitHub Pages |
 
-## Lizenzen
+## Lizenz
 
-Schriften: Press Start 2P und VT323, SIL Open Font License (Texte in `assets/fonts`).
-Brot, Controller und Symbol stammen aus Biostorm von GlowishCoding.
+**Copyright (c) 2026 Philipp Kluck. Alle Rechte vorbehalten.** Siehe [`LICENSE`](LICENSE).
+
+- Der Quellcode ist öffentlich, damit man ihn lesen kann, aber er ist **nicht Open Source**.
+- Code, Grafiken, Pixelbilder, Screenshots und Texte dürfen ohne schriftliche Erlaubnis nicht verwendet, kopiert, verändert oder weitergegeben werden.
+- Brot, Controller und Symbol stammen aus Biostorm, ebenfalls von Philipp Kluck.
+- **Schriften** in `assets/fonts` behalten ihre eigene Lizenz: Press Start 2P und VT323 stehen unter der SIL Open Font License (Texte in `assets/fonts`).

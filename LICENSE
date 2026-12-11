@@ -1,0 +1,36 @@
+GlowishCoding website
+Copyright (c) 2026 Philipp Kluck. All rights reserved.
+
+This repository and everything in it (source code, graphics, pixel art,
+screenshots, texts and all other content), except the third-party fonts
+listed below, is the property of Philipp Kluck.
+
+The source code is publicly visible for viewing only. You may visit the
+website at its official address. No other rights are granted. Without prior
+written permission from Philipp Kluck, you may not:
+
+  - use, copy or reproduce any part of this repository, in whole or in part,
+  - modify, adapt, translate or create derivative works,
+  - publish, distribute, sublicense, host, sell or otherwise make it available,
+  - use any of its graphics or texts in other works.
+
+Forking on GitHub is only permitted to the extent required by the GitHub
+Terms of Service; it grants no further rights.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR ANY CLAIM, DAMAGES OR
+OTHER LIABILITY ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR
+ITS USE.
+
+For permission requests, contact Philipp Kluck via GitHub
+(https://github.com/kluceka1982).
+
+---
+
+Third-party fonts in `assets/fonts/` are not covered by this notice. They keep
+their own licenses, whose notices must be retained:
+
+  - Press Start 2P (assets/fonts/press-start-2p.woff2): SIL Open Font License,
+    see assets/fonts/OFL-press-start-2p.txt
+  - VT323 (assets/fonts/vt323.woff2): SIL Open Font License,
+    see assets/fonts/OFL-vt323.txt
