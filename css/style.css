@@ -187,6 +187,38 @@ main {
   color: #e3d2b4;
   font: 400 clamp(0.625rem, 2.4vw, 0.8125rem)/1.6 var(--head);
 }
+/* Breite Fenster: Kasten so breit wie die Kacheln, Bild links neben dem Text, damit die Zeilen lesbar lang bleiben */
+@media (min-width: 1021px) {
+  .intro {
+    display: grid;
+    grid-template-columns: auto minmax(0, 1fr);
+    grid-template-rows: auto auto auto auto 1fr;
+    gap: 14px 44px;
+    max-width: none;
+    padding: 34px 44px 34px;
+  }
+  .intro h2 {
+    grid-column: 1 / -1;
+    margin-bottom: 10px;
+  }
+  .intro .art {
+    grid-column: 1;
+    grid-row: 2 / -1;
+    width: 512px; /* vierfach: bleibt ganzzahlig und damit scharf */
+    margin: 0 0 var(--px);
+  }
+  .intro p {
+    grid-column: 2;
+    max-width: 70ch;
+  }
+  .intro .sign {
+    align-self: end;
+    justify-self: end;
+  }
+}
+@media (min-width: 1021px) and (max-width: 1320px) {
+  .intro .art { width: calc(128 * var(--px)); }
+}
 .head {
   display: flex;
   flex-wrap: wrap;
