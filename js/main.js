@@ -43,6 +43,11 @@
     return el('p', 'tech', {}, el('b', '', {}, TEXTS[lang].tech + ': '), names);
   }
 
+  /** Schild auf dem Bild: Das Spiel läuft auch auf dem Smartphone. */
+  function mobileBadge() {
+    return el('p', 'mobile', {}, el('span', 'phone', { 'aria-hidden': 'true' }), TEXTS[lang].mobile);
+  }
+
   function makeTile(project) {
     const t = TEXTS[lang],
       text = project[lang],
@@ -64,7 +69,7 @@
       'article',
       'tile' + (project.big ? ' big' : '') + (project.play ? ' playable' : ''),
       { tabindex: '-1', 'aria-labelledby': titleId, 'data-id': project.id },
-      el('div', 'shot', {}, shot),
+      el('div', 'shot', {}, shot, ...(project.mobile ? [mobileBadge()] : [])),
       el(
         'div',
         'body',

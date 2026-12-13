@@ -26,6 +26,7 @@ Ist eine Quelle nicht erreichbar, bleibt der alte Wert stehen und das Skript mel
 3. In `tools/update.mjs` unter `SOURCES` angeben, wo die Version steht, und das Skript starten.
 
 Ändert sich ein Projekt von „In Arbeit“ zu spielbar, reicht ein `play:` mit der Adresse in `js/projects.js`.
+Läuft ein Spiel auch auf dem Smartphone, zeigt `mobile: true` ein Schild auf dem Bild.
 
 ## Aufbau
 

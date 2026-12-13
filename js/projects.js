@@ -7,6 +7,7 @@
    tech    verwendete Technologien, in beiden Sprachen gleich
    big     true = große Kachel oben
    play    Adresse zum Spielen; ohne sie erscheint "In Arbeit"
+   mobile  true = auch auf dem Smartphone spielbar, ein Schild auf dem Bild zeigt das
    source  Adresse des öffentlichen Quellcodes (optional)
    de/en   Genre, Beschreibung und Bildbeschreibung; "stage" ersetzt eine fehlende Versionsnummer */
 const PROJECTS = [
@@ -19,6 +20,7 @@ const PROJECTS = [
     tech: ['JavaScript', 'PixiJS 8 (WebGL)', 'PeerJS (WebRTC)', 'Web Audio'],
     big: true,
     play: 'https://kluceka1982.github.io/biostorm/',
+    mobile: true,
     source: 'https://github.com/kluceka1982/biostorm',
     de: {
       genre: 'Koop-Weltraum-Shooter',
