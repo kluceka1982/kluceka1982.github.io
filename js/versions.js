@@ -1,8 +1,8 @@
 /* Automatisch erzeugt von tools/update.mjs, nicht von Hand ändern. */
 const VERSIONS = {
   "biostorm": {
-    "version": "0.5.1",
-    "date": "2026-12-12"
+    "version": "0.6.10",
+    "date": "2026-12-14"
   },
   "baalbarian": {
     "version": "0.9.7",
