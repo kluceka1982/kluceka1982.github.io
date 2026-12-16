@@ -22,7 +22,7 @@ Ist eine Quelle nicht erreichbar, bleibt der alte Wert stehen und das Skript mel
 
 ## Ein Spiel ergänzen
 
-1. Bild nach `assets/tiles/` legen: 320×180 Pixel für die obere Reihe (`big: true`), 240×135 für die untere.
+1. Bild nach `assets/tiles/` legen: im Format 16:9, ab 320×180 Pixel für die obere Reihe (`big: true`), ab 240×135 für die untere.
 2. Eintrag in `js/projects.js` ergänzen. Die Felder sind oben in der Datei erklärt.
 3. In `tools/update.mjs` unter `SOURCES` angeben, wo die Version steht, und das Skript starten.
 
