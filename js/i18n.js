@@ -23,7 +23,14 @@ const TEXTS = {
     intro3: 'Auch die Musik entsteht von Grund auf: Note für Note komponiert für einen Synthesizer, der direkt im Code steckt. Oszillatoren, Filter, Hüllkurven und Hall formen jeden Ton, ganz wie bei den Soundchips von damals, nur mit ein paar Stimmen mehr.',
     intro4: 'Doch auch mit Claude fällt kein Spiel vom Himmel: In jedem Projekt stecken viele, viele, viele Stunden Arbeit, unzählige Ideen und jede Menge Herzblut.',
     intro5: 'Das Kind von damals vor dem Röhrenfernseher hätte es nicht für möglich gehalten.',
-    intro6: 'Und jetzt bist du dran: Such dir unten ein Spiel aus, drück Start und lass dich ein Stück zurücktragen in die Zeit, in der ein flimmernder Bildschirm die ganze Welt war.'
+    labTitle: 'Jedes Spiel ein Experiment',
+    labArt: 'Pixelbild in Schwarzweiß: Nachts am Schreibtisch, vor dem Fenster steht der Mond. Auf dem Bildschirm leuchten Code und ein kleiner Held im Sprung, im Regal steht der Joystick von damals.',
+    lab1: 'Alle Spiele hier sind Experimente. Ein fertiges Rezept habe ich nie, nur viele Seiten handschriftlicher Notizen, Ideen und einen Plan, wie ich es Schritt für Schritt umsetzen könnte.',
+    lab2: 'So wird aus einer Idee und einem leeren Bildschirm ganz langsam eine Welt: Erst leuchtet ein einzelnes Pixel, dann erklingt ein Ton, und irgendwann steht da plötzlich ein fertiger Boss, bereit, dich fertigzumachen.',
+    lab3: 'Mit jedem Projekt verstehe ich ein wenig mehr von der Magie dahinter. Ich lerne, wie Spiele entstehen und wie ich besser und zielgerichteter mit Claude arbeite, und baue meine eigenen Coding-Skills aus, Zeile für Zeile. Nach und nach wandern neue Technologien wie PixiJS und WebGL in mein Inventar.',
+    lab4: 'Das ist viel Arbeit, und ich lerne dabei unfassbar viel.',
+    lab5: 'Aber kaum etwas macht mir mehr Spaß, als meine eigenen Ideen zum Leben zu erwecken: Was eben noch eine Notiz am Seitenrand war, hüpft plötzlich über den Bildschirm.',
+    introEnd: 'Und jetzt bist du dran: Such dir unten ein Spiel aus, drück Start und lass dich ein Stück zurücktragen in die Zeit, in der ein flimmernder Bildschirm die ganze Welt war.'
   },
   en: {
     title: 'GlowishCoding: games in 16-bit style',
@@ -48,7 +55,14 @@ const TEXTS = {
     intro3: 'The music is built from scratch too: composed note by note for a synthesizer that lives right inside the code. Oscillators, filters, envelopes and reverb shape every sound, just like the sound chips back then, only with a few more voices.',
     intro4: 'Still, even with Claude no game falls from the sky: every project holds many, many, many hours of work, countless ideas and a whole lot of heart and soul.',
     intro5: 'The kid in front of that old CRT would never have believed it.',
-    intro6: "And now it's your turn: pick a game below, press Start and let yourself drift back to a time when a flickering screen was the whole world."
+    labTitle: 'Every game an experiment',
+    labArt: 'Black and white pixel art: a desk at night, the moon outside the window. Code and a little hero in mid-jump glow on the screen, and the joystick from back then sits on the shelf.',
+    lab1: 'All the games here are experiments. I never have a finished recipe, just many pages of handwritten notes, ideas and a plan for how I might bring it all to life, step by step.',
+    lab2: 'And so an idea and an empty screen slowly turn into a world: first a single pixel lights up, then a note rings out, and at some point a finished boss is suddenly standing there, ready to finish you off.',
+    lab3: 'With every project I understand a little more of the magic behind it. I am learning how games are made and how to work with Claude better and with a clearer aim. And I am building up my own coding skills, line by line. Bit by bit, new technologies like PixiJS and WebGL find their way into my inventory.',
+    lab4: 'It is a lot of work, and I learn an incredible amount along the way.',
+    lab5: 'But hardly anything is more fun to me than bringing my own ideas to life: what was just a note in the margin a moment ago is suddenly hopping across the screen.',
+    introEnd: "And now it's your turn: pick a game below, press Start and let yourself drift back to a time when a flickering screen was the whole world."
   }
 };
 

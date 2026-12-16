@@ -37,6 +37,7 @@ Läuft ein Spiel auch auf dem Smartphone, zeigt `mobile: true` ein Schild auf de
 | `js/i18n.js` | feste Texte der Seite, Wahl der Sprache |
 | `js/banner.js` | gezeichnetes Titelbild |
 | `js/main.js` | Kacheln und Bedienung |
+| `tools/intro-art.mjs`, `tools/workshop-art.mjs` | zeichnen die Pixelbilder der beiden Kästen, gemeinsames Werkzeug in `tools/pixel-kit.mjs` |
 | `.github/workflows/pages.yml` | Veröffentlichung auf GitHub Pages |
 
 ## Lizenz
