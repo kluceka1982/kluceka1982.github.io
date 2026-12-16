@@ -9,7 +9,7 @@ const VERSIONS = {
     "date": "2026-12-09"
   },
   "alone": {
-    "version": "0.2.0",
+    "version": "0.5.3",
     "date": "2026-12-16"
   },
   "eboria": {
