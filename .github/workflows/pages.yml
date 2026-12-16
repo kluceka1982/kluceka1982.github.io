@@ -1,5 +1,7 @@
 # Veröffentlicht die Seite auf GitHub Pages: bei jedem Push auf main, einmal täglich und auf Knopfdruck.
 # Vorher holt tools/update.mjs die aktuellen Versionen der online spielbaren Spiele.
+# Zwei Jobs: "build" lädt das Paket hoch, "deploy" veröffentlicht es. In einem einzigen Job fand GitHub das
+# gerade erst hochgeladene Paket manchmal noch nicht.
 # Einmalig nötig: Settings > Pages > Source = "GitHub Actions".
 name: Webseite veröffentlichen
 
@@ -12,19 +14,17 @@ on:
 
 permissions:
   contents: read
-  pages: write
-  id-token: write
 
 concurrency:
   group: pages
   cancel-in-progress: false
 
 jobs:
-  deploy:
+  build:
     runs-on: ubuntu-latest
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+    permissions:
+      contents: read
+      pages: read
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -40,5 +40,16 @@ jobs:
       - uses: actions/upload-pages-artifact@v3
         with:
           path: _site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
       - id: deployment
         uses: actions/deploy-pages@v4
