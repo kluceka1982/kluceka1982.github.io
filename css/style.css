@@ -243,9 +243,6 @@ h2 {
 .tile {
   grid-column: span 2;
 }
-.tile.big {
-  grid-column: span 3;
-}
 
 /* Kachel: Pixelrahmen mit ausgesparten Ecken, oben/links hell, unten/rechts dunkel */
 .tile {
@@ -313,11 +310,11 @@ h2 {
 
 .body {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) auto;
-  grid-template-rows: auto auto 1fr auto;
+  grid-template-columns: minmax(0, 1fr);
+  grid-template-rows: auto auto auto 1fr auto;
   align-items: start;
   flex: 1;
-  gap: 4px 20px;
+  gap: 4px;
   padding: 22px 22px 24px;
 }
 h3 {
@@ -357,16 +354,14 @@ h3::before {
 }
 
 .genre {
-  grid-column: 1;
   color: var(--soft);
 }
 .version {
-  grid-column: 2;
-  grid-row: 1 / span 2;
   display: flex;
-  flex-direction: column;
-  align-items: flex-end;
-  gap: 6px;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px 12px;
+  margin-top: 8px;
   color: var(--soft);
   font-size: 1.25rem;
   line-height: 1.1;
@@ -379,13 +374,11 @@ h3::before {
   font: 400 0.75rem/1 var(--head);
 }
 .text {
-  grid-column: 1 / -1;
   max-width: 62ch;
   margin-top: 12px;
   text-wrap: pretty;
 }
 .tech {
-  grid-column: 1 / -1;
   margin-top: 12px;
   color: var(--soft);
 }
@@ -394,7 +387,6 @@ h3::before {
   font-weight: 400;
 }
 .actions {
-  grid-column: 1 / -1;
   display: flex;
   flex-wrap: wrap;
   align-items: center;
@@ -446,44 +438,17 @@ footer {
 
 /* ---------- Schmalere Fenster ---------- */
 
-/* Mittlere Breite: Schild unter den Titel, sonst wird es in den kleinen Kacheln eng */
-.tile:not(.big) .body {
-  grid-template-columns: minmax(0, 1fr);
-  grid-template-rows: auto auto auto 1fr auto;
-}
-.tile:not(.big) .version {
-  grid-column: 1;
-  grid-row: 3;
-  flex-direction: row;
-  align-items: center;
-  flex-wrap: wrap;
-  gap: 6px 12px;
-  margin-top: 8px;
-}
-
-@media (max-width: 1020px) {
-  .tile, .tile.big { grid-column: span 3; }
+/* Unter 1121px sind drei Spalten zu eng für das Smartphone-Schild und beide Links */
+@media (max-width: 1120px) {
+  .tile { grid-column: span 3; }
   /* Letzte Kachel allein in der Reihe: volle Breite mit flacherem Bild */
   .tile:last-child:nth-child(odd) { grid-column: span 6; }
   .tile:last-child:nth-child(odd) .shot { aspect-ratio: 21 / 9; }
-  .big .body {
-    grid-template-columns: minmax(0, 1fr);
-    grid-template-rows: auto auto auto 1fr auto;
-  }
-  .big .version {
-    grid-column: 1;
-    grid-row: 3;
-    flex-direction: row;
-    align-items: center;
-    flex-wrap: wrap;
-    gap: 6px 12px;
-    margin-top: 8px;
-  }
   .big h3 { font-size: 1.125rem; }
 }
 @media (max-width: 660px) {
   .grid { gap: 26px; }
-  .tile, .tile.big, .tile:last-child:nth-child(odd) { grid-column: 1 / -1; }
+  .tile, .tile:last-child:nth-child(odd) { grid-column: 1 / -1; }
   .tile:last-child:nth-child(odd) .shot { aspect-ratio: 16 / 9; }
   main { padding-top: 28px; }
   .keys { display: none; }

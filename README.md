@@ -14,6 +14,7 @@ Das Skript liest die Versionen aller Projekte und schreibt sie nach `js/versions
 | Projekt | Quelle |
 |---|---|
 | Biostorm, Baalbarian | öffentliche Adresse des Spiels. Auf GitHub läuft das zusätzlich jeden Tag von selbst |
+| Alone | `package.json` im öffentlichen Repo, ebenfalls jeden Tag von selbst |
 | Eboria, Nebelkarte | private Repos über das angemeldete `gh` |
 | CRPG | `CMakeLists.txt` im Nachbarordner `..\CRPG` |
 
@@ -21,7 +22,7 @@ Ist eine Quelle nicht erreichbar, bleibt der alte Wert stehen und das Skript mel
 
 ## Ein Spiel ergänzen
 
-1. Bild nach `assets/tiles/` legen: 320×180 Pixel für eine große Kachel, 240×135 für eine kleine.
+1. Bild nach `assets/tiles/` legen: 320×180 Pixel für die obere Reihe (`big: true`), 240×135 für die untere.
 2. Eintrag in `js/projects.js` ergänzen. Die Felder sind oben in der Datei erklärt.
 3. In `tools/update.mjs` unter `SOURCES` angeben, wo die Version steht, und das Skript starten.
 

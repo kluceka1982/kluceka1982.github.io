@@ -2,10 +2,10 @@
 
    id      Schlüssel, derselbe wie in js/versions.js und tools/update.mjs
    color   Leitfarbe der Kachel
-   image   Szene aus assets/tiles (320×180 für große, 240×135 für kleine Kacheln)
+   image   Szene aus assets/tiles (320×180 für die obere Reihe, 240×135 für die untere)
    focus   welcher Bildteil sichtbar bleibt, wenn die Kachel das Bild beschneidet: [waagrecht, senkrecht], 0 bis 1
    tech    verwendete Technologien, in beiden Sprachen gleich
-   big     true = große Kachel oben
+   big     true = obere Reihe, mit größerem Titel
    play    Adresse zum Spielen; ohne sie erscheint "In Arbeit"
    mobile  true = auch auf dem Smartphone spielbar, ein Schild auf dem Bild zeigt das
    source  Adresse des öffentlichen Quellcodes (optional)
@@ -51,6 +51,28 @@ const PROJECTS = [
       genre: 'Arena brawler',
       text: 'The red moon wakes the hordes of the night. Four barbarians, each with their own fighting style, slash, kick and block wave after wave up to the throne of the Blood God. With blood boons, a merchant and plenty of bosses.',
       alt: 'A barbarian in a horned helmet fights wolves, a shield bearer and a troll in a dark forest.'
+    }
+  },
+  {
+    id: 'alone',
+    name: 'Alone',
+    color: '#6fb4ff',
+    image: 'assets/tiles/alone.png',
+    focus: [0.5, 0.5],
+    tech: ['JavaScript', 'PixiJS 8 (Canvas)', 'Web Audio', 'Vite'],
+    big: true,
+    play: 'https://kluceka1982.github.io/Alone-Idler/',
+    mobile: true,
+    source: 'https://github.com/kluceka1982/Alone-Idler',
+    de: {
+      genre: 'Idle-Spiel',
+      text: 'Eine kleine Insel, ein Leuchtturm und du. Sammle Holz, fang Fisch, bau die Insel aus und halte das Licht am Brennen, während Tag und Nacht über die See ziehen. Auch wenn du kurz weg bist, geht die Arbeit weiter.',
+      alt: 'Ein rot-weißer Leuchtturm wirft in der Abenddämmerung seinen Lichtkegel über die See, daneben ein Haus, ein Steg und ein Segelboot.'
+    },
+    en: {
+      genre: 'Idle game',
+      text: 'A small island, a lighthouse and you. Gather wood, catch fish, improve the island and keep the light burning while day and night drift across the sea. The work carries on even when you step away for a while.',
+      alt: 'A red and white lighthouse casts its beam across the sea at dusk, next to a house, a pier and a sailing boat.'
     }
   },
   {

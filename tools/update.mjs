@@ -80,6 +80,26 @@ export const SOURCES = {
     }
   },
 
+  alone: {
+    online: true,
+    async read(old, onlineOnly) {
+      // Das veröffentlichte Spiel ist gebündelt, die Versionsnummer steht lesbar nur in der package.json
+      const text = await web(`https://raw.githubusercontent.com/${OWNER}/Alone-Idler/main/package.json`);
+      const { version } = JSON.parse(text);
+      if (!version) throw new Error('version nicht gefunden');
+      if (old?.version === version && old.date) return old;
+      if (onlineOnly) return { version, date: null };
+      // Datum: ältester Commit, der schon diese Version enthält. Vom neuesten rückwärts bis zur nächsten anderen.
+      const commits = JSON.parse(gh('Alone-Idler/commits?path=package.json&per_page=50'));
+      let first = null;
+      for (const c of commits) {
+        if (JSON.parse(ghFile('Alone-Idler', `package.json?ref=${c.sha}`)).version !== version) break;
+        first = c;
+      }
+      return { version, date: first ? day(first.commit.author.date) : null };
+    }
+  },
+
   eboria: {
     // Eboria hat noch keine Versionsnummer: nur der Tag der letzten Änderung
     async read() {
