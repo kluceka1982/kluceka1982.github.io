@@ -32,6 +32,9 @@ jobs:
           node-version: 22
       - name: Versionen holen
         run: node tools/update.mjs --online
+        env:
+          # Für das Datum von Alone: damit darf gh öffentliche Repos lesen
+          GH_TOKEN: ${{ github.token }}
       - name: Seite zusammenstellen
         run: |
           mkdir _site
