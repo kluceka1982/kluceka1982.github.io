@@ -9,12 +9,12 @@ const VERSIONS = {
     "date": "2026-12-09"
   },
   "alone": {
-    "version": "0.5.3",
-    "date": "2026-12-16"
+    "version": "0.21.0",
+    "date": "2026-12-19"
   },
   "eboria": {
     "version": null,
-    "date": "2026-12-11"
+    "date": "2026-12-17"
   },
   "crpg": {
     "version": "0.1.0",
