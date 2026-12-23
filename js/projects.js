@@ -39,7 +39,7 @@ const PROJECTS = [
     color: '#ff9340',
     image: 'assets/tiles/baalbarian.png',
     focus: [0.75, 0.9],
-    tech: ['JavaScript', 'HTML5 Canvas', 'Web Audio'],
+    tech: ['JavaScript', 'HTML5 Canvas', 'WebGL 2', 'Web Audio'],
     big: true,
     play: 'https://kluceka1982.github.io/Baalbarian/',
     de: {
