@@ -76,6 +76,27 @@ const PROJECTS = [
     }
   },
   {
+    id: 'knallermann',
+    name: 'Knallermann',
+    color: '#45e0c4',
+    image: 'assets/tiles/knallermann.png',
+    focus: [0.7, 0.5],
+    tech: ['JavaScript', 'Phaser 4 (WebGL)', 'PeerJS (WebRTC)', 'Web Audio', 'Vite'],
+    big: true,
+    play: 'https://kluceka1982.github.io/knallermann/',
+    source: 'https://github.com/kluceka1982/knallermann',
+    de: {
+      genre: 'Bomben-Partyspiel',
+      text: 'Vier Wölfe, vier Bomben, eine verschneite Arena. Wer rausfliegt, spukt als Geist weiter und kann zurückkehren. Zu viert an einem Rechner, online oder im Turnier für bis zu zwölf Leute, Bots füllen freie Plätze.',
+      alt: 'Ein blauer, ein roter und ein gelber Wolf in einer Arena aus Holzkisten und Steinblöcken, in der Mitte sprengt eine kreuzförmige Explosion mehrere Kisten.'
+    },
+    en: {
+      genre: 'Bomb party game',
+      text: 'Four wolves, four bombs, one snowy arena. If you get knocked out, you haunt the others as a ghost and can win your way back. Up to four on one computer, online or in a tournament for up to twelve, with bots for the empty seats.',
+      alt: 'A blue, a red and a yellow wolf in an arena of wooden crates and stone blocks, with a cross-shaped blast breaking several crates in the middle.'
+    }
+  },
+  {
     id: 'eboria',
     name: 'Eboria',
     color: '#8fd06a',

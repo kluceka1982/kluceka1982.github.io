@@ -105,6 +105,18 @@ export const SOURCES = {
     }
   },
 
+  knallermann: {
+    online: true,
+    async read() {
+      // Das veröffentlichte Spiel ist gebündelt. Im öffentlichen Repo steht die neueste Version samt Datum
+      // ganz oben im Changelog, daraus nimmt auch das Spiel selbst seine Versionsnummer.
+      const text = await web(`https://raw.githubusercontent.com/${OWNER}/knallermann/main/src/config/changelog.js`);
+      const version = pick(text, /version: '([\d.]+)'/, 'version');
+      const date = text.match(/version: '[\d.]+',\s*date: '([\d-]+)'/);
+      return { version, date: date ? date[1] : null };
+    }
+  },
+
   eboria: {
     // Eboria hat noch keine Versionsnummer: nur der Tag der letzten Änderung
     async read() {

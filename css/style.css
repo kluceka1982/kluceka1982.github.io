@@ -237,11 +237,18 @@ h2 {
 
 .grid {
   display: grid;
-  grid-template-columns: repeat(6, minmax(0, 1fr));
+  grid-template-columns: repeat(8, minmax(0, 1fr));
   gap: 30px;
 }
+/* Vier Kacheln je Reihe */
 .tile {
   grid-column: span 2;
+}
+/* Eine unvollständige letzte Reihe steht mittig */
+@media (min-width: 1261px) {
+  .tile:nth-child(4n + 1):nth-last-child(3) { grid-column: 2 / span 2; }
+  .tile:nth-child(4n + 1):nth-last-child(2) { grid-column: 3 / span 2; }
+  .tile:nth-child(4n + 1):last-child { grid-column: 4 / span 2; }
 }
 
 /* Kachel: Pixelrahmen mit ausgesparten Ecken, oben/links hell, unten/rechts dunkel */
@@ -390,7 +397,7 @@ h3::before {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
-  gap: 14px 24px;
+  gap: 14px 12px;
   min-height: 46px;
   margin-top: 18px;
 }
@@ -438,18 +445,24 @@ footer {
 
 /* ---------- Schmalere Fenster ---------- */
 
-/* Unter 1121px sind drei Spalten zu eng für das Smartphone-Schild und beide Links */
-@media (max-width: 1120px) {
-  .tile { grid-column: span 3; }
-  /* Letzte Kachel allein in der Reihe: volle Breite mit flacherem Bild */
-  .tile:last-child:nth-child(odd) { grid-column: span 6; }
-  .tile:last-child:nth-child(odd) .shot { aspect-ratio: 21 / 9; }
+/* Vier Spalten auf kleineren Bildschirmen: alles etwas enger, damit Schild, Titel und beide Links passen */
+@media (min-width: 1261px) and (max-width: 1400px) {
+  :root { --side: 24px; }
+  .grid { gap: 20px; }
+  .body { padding-inline: 18px; }
+  .big h3 { font-size: 1.125rem; }
+  .mobile { font-size: 0.5625rem; }
+}
+/* Unter 1261px sind vier Spalten zu eng für das Smartphone-Schild und beide Links */
+@media (max-width: 1260px) {
+  .tile { grid-column: span 4; }
+  /* Letzte Kachel allein in der Reihe: mittig */
+  .tile:last-child:nth-child(odd) { grid-column: 3 / span 4; }
   .big h3 { font-size: 1.125rem; }
 }
 @media (max-width: 660px) {
   .grid { gap: 26px; }
   .tile, .tile:last-child:nth-child(odd) { grid-column: 1 / -1; }
-  .tile:last-child:nth-child(odd) .shot { aspect-ratio: 16 / 9; }
   main { padding-top: 28px; }
   .keys { display: none; }
 }
