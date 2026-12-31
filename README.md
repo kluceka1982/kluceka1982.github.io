@@ -15,7 +15,6 @@ Das Skript liest die Versionen aller Projekte und schreibt sie nach `js/versions
 |---|---|
 | Biostorm, Baalbarian | öffentliche Adresse des Spiels. Auf GitHub läuft das zusätzlich jeden Tag von selbst |
 | Alone | `package.json` im öffentlichen Repo, ebenfalls jeden Tag von selbst, samt Datum |
-| Knallermann | `src/config/changelog.js` im öffentlichen Repo, ebenfalls jeden Tag von selbst, samt Datum |
 | Eboria, Nebelkarte | private Repos über das angemeldete `gh` |
 | CRPG | `CMakeLists.txt` im Nachbarordner `..\CRPG` |
 

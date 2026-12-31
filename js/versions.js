@@ -12,10 +12,6 @@ const VERSIONS = {
     "version": "0.40.125",
     "date": "2026-12-29"
   },
-  "knallermann": {
-    "version": "0.5.1",
-    "date": "2026-12-29"
-  },
   "eboria": {
     "version": null,
     "date": "2026-12-17"
